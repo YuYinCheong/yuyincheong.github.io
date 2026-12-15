@@ -5,7 +5,7 @@ main:
   - title: "About"
     url: /
   - title: "Resume"
-    url: "/files/Yu%20Yin%2C%20Cheong-Resume.pdf"
+    url: /resume/
   - title: "Certifications"
     url: /certifications/
 
