@@ -2,7 +2,7 @@
 title: "Resume"
 permalink: /resume/
 layout: single
-author_profile: false
+author_profile: true
 ---
 
 {% assign resume_url = '/files/Yu%20Yin%2C%20Cheong-Resume.pdf' | relative_url %}
