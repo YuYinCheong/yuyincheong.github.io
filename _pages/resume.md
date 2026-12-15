@@ -5,14 +5,22 @@ layout: single
 author_profile: false
 ---
 
+{% assign resume_url = '/files/Yu%20Yin%2C%20Cheong-Resume.pdf' | relative_url %}
+
 <p>
-  <a href="{{ '/files/Yu_Yin_Cheong_Resume.pdf' | relative_url }}" download>
-    Download resume (PDF)
+  <a class="btn btn--primary" href="{{ resume_url }}" download>
+    Download Resume (PDF)
   </a>
 </p>
 
 <iframe
-  src="{{ '/files/Yu_Yin_Cheong_Resume.pdf' | relative_url }}"
-  title="Yu Yin Cheong’s resume"
-  style="display: block; width: 100%; height: 80vh; border: 0; border-radius: 12px;">
+  src="{{ resume_url }}"
+  title="Yu Yin Cheong's Resume"
+  style="
+    display: block;
+    width: 100%;
+    height: 85vh;
+    border: none;
+    border-radius: 12px;
+  ">
 </iframe>
