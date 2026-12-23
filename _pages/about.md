@@ -33,6 +33,8 @@ Analyzed 545 residential properties to examine the relationship between housing 
 
 Collaborated on a project analyzing clinical data from the MIMIC-IV dataset to investigate healthcare questions through statistical analysis and machine learning.
 
+[View all projects →](/projects/)
+
 ## Leadership
 
 I founded and served as President of the Actuarial Students Association (ASA) at UNF, promoting peer learning, student engagement, and professional development for students interested in actuarial science and related fields.
