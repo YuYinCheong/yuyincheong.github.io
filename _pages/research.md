@@ -8,7 +8,7 @@ author_profile: true
 ## Building a Multi-Omics Data Foundation for Therapeutic Target Discovery in Prediabetes
 
 *Chalk-Carey Research Group, University of North Florida*  
-*Undergraduate Research Assistant*
+*Research Assistant*
 
 ### Overview
 
