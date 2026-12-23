@@ -21,7 +21,7 @@ University of North Florida
 
 ## Awards & Recognition
 
-**Second Place — AI-Augmented Software Engineering Challenge**  
+**Second Place: AI-Augmented Software Engineering Challenge**  
 2026
 
 Collaborated on the development of a technology solution for Epic-Cure through an AI-assisted software engineering competition.
