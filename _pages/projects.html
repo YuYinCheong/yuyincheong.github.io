@@ -3,414 +3,588 @@ layout: single
 title: "Projects"
 permalink: /projects/
 author_profile: true
-
-featured:
-  - title: Housing Price Analysis
-    category: Data Science
-    description: Analyzed 545 residential properties using multiple linear regression. The final model explained 71.06% of the observed variation in log-transformed housing prices.
-    tags: [Python, Statistics, Regression, Data Analysis]
-    github: Housing-Price-Analysis
-
-  - title: Clinic Waiting Room
-    category: Data Structures
-    description: Developed a patient management system supporting patient registration, record retrieval, and first-come, first-served scheduling using custom data structures.
-    tags: [Java, Linked Queue, Binary Search Tree, Merge Sort]
-    github: Clinic-Waiting-Room
-
-  - title: Airport Rideshare Scheduler
-    category: Algorithms
-    description: Developed an airport rideshare scheduling system that automates driver and vehicle assignments while accounting for passenger capacity and VIP prioritization.
-    tags: [Java, Round-Robin, Scheduling, Algorithms]
-    github: Airport-Rideshare-Scheduler
-
-  - title: Multithreaded Socket Client
-    category: Computer Networks
-    description: Developed Java TCP clients to evaluate request turnaround times across iterative and concurrent servers under varying numbers of simultaneous requests.
-    tags: [Java, TCP/IP, Multithreading, Performance Testing]
-    github: Multithreaded-Socket-Client
-
-additional:
-  - title: Basketball Player Registry
-    description: A desktop application for managing basketball player records, contract information, and salary ranges.
-    tags: [Java, Swing, CSV]
-    github: Basketball-Player-Registry
-
-  - title: Fish Catch Tracker
-    description: A command-line application for recording, managing, and analyzing fishing catches using persistent CSV storage.
-    tags: [Java, CSV, File Handling]
-    github: Fish-Catch-Tracker
-
-  - title: Shopping List Analyzer
-    description: An interactive application for analyzing shopping lists through frequency counts, duplicate detection, and string manipulation.
-    tags: [Java, Arrays, Collections]
-    github: Shopping-List-Analyzer
 ---
 
 <style>
 
-.yy-projects {
-  --accent: #397bb5;
-  --border: rgba(130, 145, 165, 0.30);
-  --soft-bg: rgba(75, 139, 200, 0.09);
-  --hover-bg: rgba(75, 139, 200, 0.05);
+.project-list {
+  margin-top: 24px;
 }
 
-.yy-projects .intro {
-  font-size: 0.95em;
-  line-height: 1.75;
-  margin-bottom: 28px;
-}
-
-.yy-projects .section-heading {
-  font-size: 1.3em;
-  font-weight: 700;
-  border: none;
-  margin: 30px 0 18px;
-  padding: 0;
-}
-
-.yy-projects .filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 24px;
-}
-
-.yy-projects .filter-button {
-  font-family: inherit;
-  font-size: 0.75em;
-  font-weight: 500;
-  color: inherit;
-  background: transparent;
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 8px 15px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.yy-projects .filter-button:hover {
-  background: var(--soft-bg);
-  border-color: var(--accent);
-}
-
-.yy-projects .filter-button.active {
-  background: #316da4;
-  color: white;
-  border-color: #316da4;
-}
-
-.yy-projects .project-grid {
+.project-entry {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 25px;
+  align-items: start;
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(128,128,128,0.25);
 }
 
-.yy-projects .project-card {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--border);
-  border-top: 4px solid var(--accent);
-  border-radius: 12px;
-  padding: 22px;
-  min-width: 0;
-  transition: transform 0.2s ease,
-              box-shadow 0.2s ease;
+.project-entry:first-child {
+  padding-top: 0;
 }
 
-.yy-projects .project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+.project-entry:last-child {
+  border-bottom: none;
 }
 
-.yy-projects .project-card[hidden] {
-  display: none;
+.project-image {
+  width: 100%;
+  display: block;
 }
 
-.yy-projects .category {
-  font-size: 0.68em;
-  text-transform: uppercase;
-  letter-spacing: 1.2px;
-  font-weight: 600;
-  opacity: 0.8;
-  margin-bottom: 10px;
+.project-image svg {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
-.yy-projects .project-title {
-  font-size: 1.08em;
-  line-height: 1.4;
-  margin: 0 0 12px;
-  font-weight: 700;
+.project-content h2 {
+  margin: 0 0 7px;
+  padding: 0;
   border: none;
+  font-size: 1.12em;
+  line-height: 1.35;
 }
 
-.yy-projects .description {
-  font-size: 0.84em;
-  line-height: 1.7;
-  margin: 0 0 18px;
-}
-
-.yy-projects .tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: auto;
-  margin-bottom: 18px;
-}
-
-.yy-projects .tag {
-  display: inline-block;
-  padding: 5px 10px;
-  font-size: 0.68em;
-  font-weight: 500;
-  border-radius: 6px;
-  background: var(--soft-bg);
-}
-
-.yy-projects .project-footer {
-  padding-top: 15px;
-  border-top: 1px solid var(--border);
-}
-
-.yy-projects .github-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 0.82em;
-  font-weight: 600;
+.project-content h2 a {
   text-decoration: none;
 }
 
-.yy-projects .github-link:hover {
+.project-content h2 a:hover {
   text-decoration: underline;
 }
 
-.yy-projects .additional {
-  margin-top: 35px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  overflow: hidden;
+.project-content .technologies {
+  font-size: 0.82em;
+  font-style: italic;
+  opacity: 0.8;
+  line-height: 1.5;
+  margin: 0 0 9px;
 }
 
-.yy-projects .additional summary {
-  padding: 20px;
-  font-size: 1em;
-  font-weight: 600;
-  cursor: pointer;
-  background: var(--soft-bg);
+.project-content .project-description {
+  font-size: 0.88em;
+  line-height: 1.65;
+  margin: 0;
 }
 
-.yy-projects .additional summary:hover {
-  background: var(--hover-bg);
-}
+@media screen and (max-width: 700px) {
 
-.yy-projects .additional-item {
-  padding: 22px;
-  border-top: 1px solid var(--border);
-}
-
-.yy-projects .additional-item h3 {
-  font-size: 1em;
-  margin: 0 0 10px;
-}
-
-.yy-projects .additional-item .tags {
-  margin-bottom: 12px;
-}
-
-.yy-projects .all-repositories {
-  text-align: center;
-  margin-top: 35px;
-  font-size: 0.9em;
-}
-
-@media screen and (max-width: 768px) {
-  .yy-projects .project-grid {
+  .project-entry {
     grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 25px 0;
   }
 
-  .yy-projects .project-card {
-    padding: 18px;
+  .project-image {
+    max-width: 280px;
   }
 
-  .yy-projects .filter-button {
-    font-size: 0.72em;
-    padding: 7px 12px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .yy-projects .project-card,
-  .yy-projects .filter-button {
-    transition: none;
-  }
-
-  .yy-projects .project-card:hover {
-    transform: none;
-  }
 }
 
 </style>
 
-<div class="yy-projects">
+<div class="project-list">
 
-  <p class="intro">
-    A collection of my academic and personal projects
-    exploring statistical modeling, data analysis,
-    algorithms, and software development.
-  </p>
+  <!-- 1. Housing Price Analysis -->
 
-  <h2 class="section-heading">Featured Projects</h2>
+  <div class="project-entry">
 
-  <div class="filters" role="group"
-       aria-label="Filter featured projects">
-
-    <button type="button"
-            class="filter-button active"
-            data-filter="All"
-            aria-pressed="true">
-      All
-    </button>
-
-    {% assign categories = page.featured | map: "category" | uniq %}
-
-    {% for category in categories %}
-      <button type="button"
-              class="filter-button"
-              data-filter="{{ category | escape }}"
-              aria-pressed="false">
-        {{ category | escape }}
-      </button>
-    {% endfor %}
-
-  </div>
-
-  <div class="project-grid">
-
-    {% for project in page.featured %}
-
-    <div class="project-card"
-         data-category="{{ project.category | escape }}">
-
-      <div class="category">
-        {{ project.category | escape }}
-      </div>
-
-      <h3 class="project-title">
-        {{ project.title | escape }}
-      </h3>
-
-      <p class="description">
-        {{ project.description | escape }}
-      </p>
-
-      <div class="tags">
-        {% for tag in project.tags %}
-          <span class="tag">{{ tag | escape }}</span>
-        {% endfor %}
-      </div>
-
-      <div class="project-footer">
-
-        <a class="github-link"
-           href="https://github.com/YuYinCheong/{{ project.github }}"
-           target="_blank"
-           rel="noopener noreferrer"
-           aria-label="View {{ project.title | escape }} on GitHub">
-
-          <i class="fab fa-github" aria-hidden="true"></i>
-          View on GitHub ↗
-
-        </a>
-
-      </div>
-
-    </div>
-
-    {% endfor %}
-
-  </div>
-
-  <details class="additional">
-
-    <summary>
-      Additional Projects ({{ page.additional | size }})
-    </summary>
-
-    {% for project in page.additional %}
-
-    <div class="additional-item">
-
-      <h3>{{ project.title | escape }}</h3>
-
-      <p class="description">
-        {{ project.description | escape }}
-      </p>
-
-      <div class="tags">
-        {% for tag in project.tags %}
-          <span class="tag">{{ tag | escape }}</span>
-        {% endfor %}
-      </div>
-
-      <a class="github-link"
-         href="https://github.com/YuYinCheong/{{ project.github }}"
-         target="_blank"
-         rel="noopener noreferrer"
-         aria-label="View {{ project.title | escape }} on GitHub">
-
-        <i class="fab fa-github" aria-hidden="true"></i>
-        View on GitHub ↗
-
-      </a>
-
-    </div>
-
-    {% endfor %}
-
-  </details>
-
-  <div class="all-repositories">
-
-    <a href="https://github.com/YuYinCheong?tab=repositories"
+    <a class="project-image"
+       href="https://github.com/YuYinCheong/Housing-Price-Analysis"
        target="_blank"
        rel="noopener noreferrer">
 
-      Explore all repositories on GitHub →
+      <svg viewBox="0 0 240 135"
+           role="img"
+           aria-label="Distribution of housing prices for 545 properties">
+
+        <rect width="240" height="135" fill="#eef4f6"/>
+
+        <g stroke="#d3e0e5" stroke-width="0.8">
+          <line x1="30" y1="25" x2="222" y2="25"/>
+          <line x1="30" y1="52" x2="222" y2="52"/>
+          <line x1="30" y1="79" x2="222" y2="79"/>
+        </g>
+
+        <g fill="#487e99">
+          <rect x="34" y="101.14" width="13" height="4.86"/>
+          <rect x="48" y="72.52" width="13" height="33.48"/>
+          <rect x="62" y="26.08" width="13" height="79.92"/>
+          <rect x="76" y="35.26" width="13" height="70.74"/>
+          <rect x="90" y="63.88" width="13" height="42.12"/>
+          <rect x="104" y="77.92" width="13" height="28.08"/>
+          <rect x="118" y="90.88" width="13" height="15.12"/>
+          <rect x="132" y="95.2" width="13" height="10.8"/>
+          <rect x="146" y="101.14" width="13" height="4.86"/>
+          <rect x="160" y="104.38" width="13" height="1.62"/>
+          <rect x="174" y="105.46" width="13" height="0.54"/>
+          <rect x="188" y="104.38" width="13" height="1.62"/>
+          <rect x="202" y="105.46" width="13" height="0.54"/>
+        </g>
+
+        <g stroke="#617b87" stroke-width="1">
+          <line x1="30" y1="15" x2="30" y2="106"/>
+          <line x1="30" y1="106" x2="222" y2="106"/>
+        </g>
+
+        <g fill="#47616e" font-size="8" font-family="Arial">
+          <text x="11" y="28">150</text>
+          <text x="11" y="55">100</text>
+          <text x="16" y="82">50</text>
+          <text x="21" y="109">0</text>
+          <text x="33" y="117">1</text>
+          <text x="75" y="117">4</text>
+          <text x="117" y="117">7</text>
+          <text x="156" y="117">10</text>
+          <text x="198" y="117">13</text>
+          <text x="125" y="129" text-anchor="middle">
+            Price (millions)
+          </text>
+        </g>
+
+      </svg>
 
     </a>
+
+    <div class="project-content">
+
+      <h2>
+        <a href="https://github.com/YuYinCheong/Housing-Price-Analysis"
+           target="_blank" rel="noopener noreferrer">
+          Housing Price Analysis
+        </a>
+      </h2>
+
+      <p class="technologies">
+        Python, pandas, statsmodels, Matplotlib
+      </p>
+
+      <p class="project-description">
+        Investigated the relationship between property
+        characteristics and housing prices using multiple linear
+        regression. The final model explained 71.06% of the
+        observed variation in log-transformed housing prices
+        across 545 residential properties.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- 2. Clinic Waiting Room -->
+
+  <div class="project-entry">
+
+    <a class="project-image"
+       href="https://github.com/YuYinCheong/Clinic-Waiting-Room"
+       target="_blank" rel="noopener noreferrer">
+
+      <svg viewBox="0 0 240 135"
+           role="img"
+           aria-label="Illustration of a first-in, first-out queue">
+
+        <rect width="240" height="135" fill="#f0f3ec"/>
+
+        <g fill="#597c55">
+          <circle cx="48" cy="66" r="23"/>
+          <circle cx="120" cy="66" r="23"/>
+          <circle cx="192" cy="66" r="23"/>
+        </g>
+
+        <g fill="#ffffff"
+           font-family="Arial"
+           font-weight="bold"
+           font-size="16"
+           text-anchor="middle">
+          <text x="48" y="72">01</text>
+          <text x="120" y="72">02</text>
+          <text x="192" y="72">03</text>
+        </g>
+
+        <g stroke="#597c55"
+           stroke-width="2"
+           fill="none">
+          <path d="M76 66 H91 M85 60 L91 66 L85 72"/>
+          <path d="M148 66 H163 M157 60 L163 66 L157 72"/>
+        </g>
+
+        <g fill="#597c55"
+           font-size="9"
+           font-family="Arial"
+           text-anchor="middle">
+          <text x="48" y="106">Front</text>
+          <text x="192" y="106">Rear</text>
+        </g>
+
+      </svg>
+
+    </a>
+
+    <div class="project-content">
+
+      <h2>
+        <a href="https://github.com/YuYinCheong/Clinic-Waiting-Room"
+           target="_blank" rel="noopener noreferrer">
+          Clinic Waiting Room
+        </a>
+      </h2>
+
+      <p class="technologies">
+        Java, Linked Queues, Binary Search Trees, Merge Sort
+      </p>
+
+      <p class="project-description">
+        Developed a walk-in clinic management system that
+        preserves patient arrival order while supporting
+        registration, record retrieval, and sorting through
+        custom data structures.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- 3. Airport Rideshare Scheduler -->
+
+  <div class="project-entry">
+
+    <a class="project-image"
+       href="https://github.com/YuYinCheong/Airport-Rideshare-Scheduler"
+       target="_blank" rel="noopener noreferrer">
+
+      <svg viewBox="0 0 240 135"
+           role="img"
+           aria-label="Illustration of a scheduled transportation route">
+
+        <rect width="240" height="135" fill="#f8f2e9"/>
+
+        <g stroke="#e5d9c8" stroke-width="1">
+          <path d="M30 0 V135 M75 0 V135 M120 0 V135
+                   M165 0 V135 M210 0 V135"/>
+          <path d="M0 25 H240 M0 65 H240 M0 105 H240"/>
+        </g>
+
+        <g fill="#ffffff">
+          <rect x="37" y="32" width="31" height="26"/>
+          <rect x="82" y="32" width="31" height="26"/>
+          <rect x="127" y="72" width="31" height="26"/>
+          <rect x="172" y="32" width="31" height="26"/>
+          <rect x="37" y="72" width="31" height="26"/>
+        </g>
+
+        <path d="M30 105 H75 V65 H120 V25 H165 V65 H210"
+              fill="none"
+              stroke="#ab7842"
+              stroke-width="4"
+              stroke-linejoin="round"/>
+
+        <circle cx="30" cy="105" r="6" fill="#ab7842"/>
+        <circle cx="210" cy="65" r="7" fill="#ab7842"/>
+        <circle cx="210" cy="65" r="3" fill="#ffffff"/>
+
+      </svg>
+
+    </a>
+
+    <div class="project-content">
+
+      <h2>
+        <a href="https://github.com/YuYinCheong/Airport-Rideshare-Scheduler"
+           target="_blank" rel="noopener noreferrer">
+          Airport Rideshare Scheduler
+        </a>
+      </h2>
+
+      <p class="technologies">
+        Java, Round-Robin Scheduling, Priority Management
+      </p>
+
+      <p class="project-description">
+        Developed a scheduling system that assigns drivers and
+        vehicles based on passenger capacity, driver rotation,
+        and VIP priority.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- 4. Multithreaded Socket Client -->
+
+  <div class="project-entry">
+
+    <a class="project-image"
+       href="https://github.com/YuYinCheong/Multithreaded-Socket-Client"
+       target="_blank" rel="noopener noreferrer">
+
+      <svg viewBox="0 0 240 135"
+           role="img"
+           aria-label="Concurrent client connections to a server">
+
+        <rect width="240" height="135" fill="#edf1f7"/>
+
+        <g fill="#526e99">
+          <circle cx="40" cy="29" r="8"/>
+          <circle cx="93" cy="29" r="8"/>
+          <circle cx="146" cy="29" r="8"/>
+          <circle cx="199" cy="29" r="8"/>
+        </g>
+
+        <g stroke="#526e99"
+           stroke-width="2"
+           fill="none">
+          <path d="M40 42 V85 M35 79 L40 85 L45 79"/>
+          <path d="M93 42 V85 M88 79 L93 85 L98 79"/>
+          <path d="M146 42 V85 M141 79 L146 85 L151 79"/>
+          <path d="M199 42 V85 M194 79 L199 85 L204 79"/>
+        </g>
+
+        <rect x="23" y="94" width="194" height="23"
+              rx="2" fill="#526e99"/>
+
+        <text x="120" y="109"
+              fill="#ffffff"
+              font-size="11"
+              font-family="Arial"
+              text-anchor="middle">
+          TCP Server
+        </text>
+
+      </svg>
+
+    </a>
+
+    <div class="project-content">
+
+      <h2>
+        <a href="https://github.com/YuYinCheong/Multithreaded-Socket-Client"
+           target="_blank" rel="noopener noreferrer">
+          Multithreaded Socket Client
+        </a>
+      </h2>
+
+      <p class="technologies">
+        Java, TCP/IP, Multithreading
+      </p>
+
+      <p class="project-description">
+        Developed a TCP client to measure individual and
+        average request turnaround times for iterative and
+        concurrent servers under varying workloads.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- 5. Basketball Player Registry -->
+
+  <div class="project-entry">
+
+    <a class="project-image"
+       href="https://github.com/YuYinCheong/Basketball-Player-Registry"
+       target="_blank" rel="noopener noreferrer">
+
+      <svg viewBox="0 0 240 135"
+           role="img"
+           aria-label="Illustrated basketball player registration form">
+
+        <rect width="240" height="135" fill="#f0eff6"/>
+
+        <rect x="25" y="15" width="190" height="105"
+              fill="#ffffff"/>
+
+        <rect x="25" y="15" width="190" height="19"
+              fill="#71648d"/>
+
+        <text x="35" y="28"
+              fill="white"
+              font-size="9"
+              font-family="Arial">
+          Player Registry
+        </text>
+
+        <g fill="#655d78"
+           font-size="9"
+           font-family="Arial">
+          <text x="36" y="50">First Name</text>
+          <text x="36" y="67">Last Name</text>
+          <text x="36" y="84">Position</text>
+          <text x="36" y="101">Age</text>
+        </g>
+
+        <g fill="#f7f6fa" stroke="#d4cde1">
+          <rect x="99" y="41" width="101" height="12"/>
+          <rect x="99" y="58" width="101" height="12"/>
+          <rect x="99" y="75" width="101" height="12"/>
+          <rect x="99" y="92" width="40" height="12"/>
+        </g>
+
+        <path d="M189 79 L193 83 L197 79"
+              fill="none" stroke="#71648d"/>
+
+        <rect x="155" y="92" width="45" height="13"
+              fill="#71648d"/>
+
+        <text x="177" y="101"
+              fill="white"
+              font-size="8"
+              text-anchor="middle"
+              font-family="Arial">
+          Submit
+        </text>
+
+      </svg>
+
+    </a>
+
+    <div class="project-content">
+
+      <h2>
+        <a href="https://github.com/YuYinCheong/Basketball-Player-Registry"
+           target="_blank" rel="noopener noreferrer">
+          Basketball Player Registry
+        </a>
+      </h2>
+
+      <p class="technologies">
+        Java, Swing, CSV
+      </p>
+
+      <p class="project-description">
+        Built a desktop application for recording and managing
+        basketball player information, including contract status,
+        salary range, age, and position.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- 6. Fish Catch Tracker -->
+
+  <div class="project-entry">
+
+    <a class="project-image"
+       href="https://github.com/YuYinCheong/Fish-Catch-Tracker"
+       target="_blank" rel="noopener noreferrer">
+
+      <svg viewBox="0 0 240 135"
+           role="img"
+           aria-label="Illustration of a fish above water">
+
+        <rect width="240" height="135" fill="#eaf4f2"/>
+
+        <g fill="#397f76">
+          <path d="M79 49
+                   Q122 16 170 49
+                   Q122 82 79 49 Z"/>
+          <path d="M82 49 L55 32 L55 66 Z"/>
+          <path d="M108 35 L123 22 L136 37 Z"/>
+        </g>
+
+        <circle cx="151" cy="46" r="3.2" fill="white"/>
+
+        <g fill="none"
+           stroke="#57978f"
+           stroke-width="2">
+
+          <path d="M22 83
+                   q10 -8 20 0 t20 0 t20 0 t20 0
+                   t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+
+          <path d="M22 96
+                   q10 -8 20 0 t20 0 t20 0 t20 0
+                   t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+
+          <path d="M22 109
+                   q10 -8 20 0 t20 0 t20 0 t20 0
+                   t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+
+        </g>
+
+      </svg>
+
+    </a>
+
+    <div class="project-content">
+
+      <h2>
+        <a href="https://github.com/YuYinCheong/Fish-Catch-Tracker"
+           target="_blank" rel="noopener noreferrer">
+          Fish Catch Tracker
+        </a>
+      </h2>
+
+      <p class="technologies">
+        Java, CSV, File Handling
+      </p>
+
+      <p class="project-description">
+        Developed a command-line application for recording,
+        retrieving, and analyzing fishing catches, with
+        persistent storage across sessions.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- 7. Shopping List Analyzer -->
+
+  <div class="project-entry">
+
+    <a class="project-image"
+       href="https://github.com/YuYinCheong/Shopping-List-Analyzer"
+       target="_blank" rel="noopener noreferrer">
+
+      <svg viewBox="0 0 240 135"
+           role="img"
+           aria-label="Illustrative ingredient frequency chart">
+
+        <rect width="240" height="135" fill="#f8f2eb"/>
+
+        <g fill="#8b613d"
+           font-family="Arial"
+           font-size="13">
+          <text x="24" y="41">Apples</text>
+          <text x="24" y="72">Milk</text>
+          <text x="24" y="103">Rice</text>
+        </g>
+
+        <g fill="#b17b4c">
+          <rect x="83" y="29" width="126" height="13"/>
+          <rect x="83" y="60" width="84" height="13"/>
+          <rect x="83" y="91" width="42" height="13"/>
+        </g>
+
+      </svg>
+
+    </a>
+
+    <div class="project-content">
+
+      <h2>
+        <a href="https://github.com/YuYinCheong/Shopping-List-Analyzer"
+           target="_blank" rel="noopener noreferrer">
+          Shopping List Analyzer
+        </a>
+      </h2>
+
+      <p class="technologies">
+        Java, Arrays, Collections
+      </p>
+
+      <p class="project-description">
+        Implemented an interactive shopping list analyzer
+        supporting ingredient frequency analysis, duplicate
+        detection, and text processing.
+      </p>
+
+    </div>
 
   </div>
 
 </div>
-
-<script>
-(function () {
-  const root = document.querySelector('.yy-projects');
-  if (!root) return;
-
-  const buttons = root.querySelectorAll('.filter-button');
-  const cards = root.querySelectorAll('.project-card');
-
-  buttons.forEach(function (button) {
-    button.addEventListener('click', function () {
-
-      const selected = button.dataset.filter;
-
-      buttons.forEach(function (item) {
-        item.classList.remove('active');
-        item.setAttribute('aria-pressed', 'false');
-      });
-
-      button.classList.add('active');
-      button.setAttribute('aria-pressed', 'true');
-
-      cards.forEach(function (card) {
-        card.hidden = selected !== 'All' &&
-                      card.dataset.category !== selected;
-      });
-
-    });
-  });
-})();
-</script>
