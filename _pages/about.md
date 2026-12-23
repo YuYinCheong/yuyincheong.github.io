@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently pursuing an M.S. in Computer and Information Sciences, specializing in Artificial Intelligence, at the University of North Florida (UNF). I hold a B.S. in Statistics from UNF, with a concentration in Actuarial Science and minors in Computing and Leadership.
+I am currently pursuing an M.S. in Computer and Information Sciences, specializing in Artificial Intelligence, at the University of North Florida (UNF). I graduated summa cum laude from UNF with a B.S. in Statistics, a concentration in Actuarial Science, and minors in Computing and Leadership.
 
 My academic and professional interests include data science, data engineering, and artificial intelligence. I enjoy working with data across the entire analytical process, from designing databases and developing data pipelines to building statistical models and interpreting results.
 
