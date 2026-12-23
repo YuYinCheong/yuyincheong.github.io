@@ -14,11 +14,12 @@ main:
   - title: "Honors & Awards"
     url: /awards/
   
+  - title: "Certifications"
+    url: /certifications/
+
   - title: "Resume"
     url: /resume/
   
-  - title: "Certifications"
-    url: /certifications/
 
   # Enable after we create the Research page.
   # - title: "Research"
