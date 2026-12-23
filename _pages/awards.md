@@ -29,7 +29,7 @@ Collaborated on the development of a technology solution for Epic-Cure through a
 **Spirit of Inquiry (WHY) Award**  
 Mayo Clinic Datathon & Data Summit, 2026
 
-**Quarterfinalist — Young Actuaries World Cup**  
+**Quarterfinalist: Young Actuaries World Cup**  
 International Actuarial Association, 2026
 
 ## Competitions & Hackathons
