@@ -1,0 +1,416 @@
+---
+layout: single
+title: "Projects"
+permalink: /projects/
+author_profile: true
+
+featured:
+  - title: Housing Price Analysis
+    category: Data Science
+    description: Analyzed 545 residential properties using multiple linear regression. The final model explained 71.06% of the observed variation in log-transformed housing prices.
+    tags: [Python, Statistics, Regression, Data Analysis]
+    github: Housing-Price-Analysis
+
+  - title: Clinic Waiting Room
+    category: Data Structures
+    description: Developed a patient management system supporting patient registration, record retrieval, and first-come, first-served scheduling using custom data structures.
+    tags: [Java, Linked Queue, Binary Search Tree, Merge Sort]
+    github: Clinic-Waiting-Room
+
+  - title: Airport Rideshare Scheduler
+    category: Algorithms
+    description: Developed an airport rideshare scheduling system that automates driver and vehicle assignments while accounting for passenger capacity and VIP prioritization.
+    tags: [Java, Round-Robin, Scheduling, Algorithms]
+    github: Airport-Rideshare-Scheduler
+
+  - title: Multithreaded Socket Client
+    category: Computer Networks
+    description: Developed Java TCP clients to evaluate request turnaround times across iterative and concurrent servers under varying numbers of simultaneous requests.
+    tags: [Java, TCP/IP, Multithreading, Performance Testing]
+    github: Multithreaded-Socket-Client
+
+additional:
+  - title: Basketball Player Registry
+    description: A desktop application for managing basketball player records, contract information, and salary ranges.
+    tags: [Java, Swing, CSV]
+    github: Basketball-Player-Registry
+
+  - title: Fish Catch Tracker
+    description: A command-line application for recording, managing, and analyzing fishing catches using persistent CSV storage.
+    tags: [Java, CSV, File Handling]
+    github: Fish-Catch-Tracker
+
+  - title: Shopping List Analyzer
+    description: An interactive application for analyzing shopping lists through frequency counts, duplicate detection, and string manipulation.
+    tags: [Java, Arrays, Collections]
+    github: Shopping-List-Analyzer
+---
+
+<style>
+
+.yy-projects {
+  --accent: #397bb5;
+  --border: rgba(130, 145, 165, 0.30);
+  --soft-bg: rgba(75, 139, 200, 0.09);
+  --hover-bg: rgba(75, 139, 200, 0.05);
+}
+
+.yy-projects .intro {
+  font-size: 0.95em;
+  line-height: 1.75;
+  margin-bottom: 28px;
+}
+
+.yy-projects .section-heading {
+  font-size: 1.3em;
+  font-weight: 700;
+  border: none;
+  margin: 30px 0 18px;
+  padding: 0;
+}
+
+.yy-projects .filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.yy-projects .filter-button {
+  font-family: inherit;
+  font-size: 0.75em;
+  font-weight: 500;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.yy-projects .filter-button:hover {
+  background: var(--soft-bg);
+  border-color: var(--accent);
+}
+
+.yy-projects .filter-button.active {
+  background: #316da4;
+  color: white;
+  border-color: #316da4;
+}
+
+.yy-projects .project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.yy-projects .project-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.yy-projects .project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+.yy-projects .project-card[hidden] {
+  display: none;
+}
+
+.yy-projects .category {
+  font-size: 0.68em;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  font-weight: 600;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.yy-projects .project-title {
+  font-size: 1.08em;
+  line-height: 1.4;
+  margin: 0 0 12px;
+  font-weight: 700;
+  border: none;
+}
+
+.yy-projects .description {
+  font-size: 0.84em;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+
+.yy-projects .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  margin-bottom: 18px;
+}
+
+.yy-projects .tag {
+  display: inline-block;
+  padding: 5px 10px;
+  font-size: 0.68em;
+  font-weight: 500;
+  border-radius: 6px;
+  background: var(--soft-bg);
+}
+
+.yy-projects .project-footer {
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+}
+
+.yy-projects .github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82em;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.yy-projects .github-link:hover {
+  text-decoration: underline;
+}
+
+.yy-projects .additional {
+  margin-top: 35px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.yy-projects .additional summary {
+  padding: 20px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--soft-bg);
+}
+
+.yy-projects .additional summary:hover {
+  background: var(--hover-bg);
+}
+
+.yy-projects .additional-item {
+  padding: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.yy-projects .additional-item h3 {
+  font-size: 1em;
+  margin: 0 0 10px;
+}
+
+.yy-projects .additional-item .tags {
+  margin-bottom: 12px;
+}
+
+.yy-projects .all-repositories {
+  text-align: center;
+  margin-top: 35px;
+  font-size: 0.9em;
+}
+
+@media screen and (max-width: 768px) {
+  .yy-projects .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .yy-projects .project-card {
+    padding: 18px;
+  }
+
+  .yy-projects .filter-button {
+    font-size: 0.72em;
+    padding: 7px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yy-projects .project-card,
+  .yy-projects .filter-button {
+    transition: none;
+  }
+
+  .yy-projects .project-card:hover {
+    transform: none;
+  }
+}
+
+</style>
+
+<div class="yy-projects">
+
+  <p class="intro">
+    A collection of my academic and personal projects
+    exploring statistical modeling, data analysis,
+    algorithms, and software development.
+  </p>
+
+  <h2 class="section-heading">Featured Projects</h2>
+
+  <div class="filters" role="group"
+       aria-label="Filter featured projects">
+
+    <button type="button"
+            class="filter-button active"
+            data-filter="All"
+            aria-pressed="true">
+      All
+    </button>
+
+    {% assign categories = page.featured | map: "category" | uniq %}
+
+    {% for category in categories %}
+      <button type="button"
+              class="filter-button"
+              data-filter="{{ category | escape }}"
+              aria-pressed="false">
+        {{ category | escape }}
+      </button>
+    {% endfor %}
+
+  </div>
+
+  <div class="project-grid">
+
+    {% for project in page.featured %}
+
+    <div class="project-card"
+         data-category="{{ project.category | escape }}">
+
+      <div class="category">
+        {{ project.category | escape }}
+      </div>
+
+      <h3 class="project-title">
+        {{ project.title | escape }}
+      </h3>
+
+      <p class="description">
+        {{ project.description | escape }}
+      </p>
+
+      <div class="tags">
+        {% for tag in project.tags %}
+          <span class="tag">{{ tag | escape }}</span>
+        {% endfor %}
+      </div>
+
+      <div class="project-footer">
+
+        <a class="github-link"
+           href="https://github.com/YuYinCheong/{{ project.github }}"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="View {{ project.title | escape }} on GitHub">
+
+          <i class="fab fa-github" aria-hidden="true"></i>
+          View on GitHub ↗
+
+        </a>
+
+      </div>
+
+    </div>
+
+    {% endfor %}
+
+  </div>
+
+  <details class="additional">
+
+    <summary>
+      Additional Projects ({{ page.additional | size }})
+    </summary>
+
+    {% for project in page.additional %}
+
+    <div class="additional-item">
+
+      <h3>{{ project.title | escape }}</h3>
+
+      <p class="description">
+        {{ project.description | escape }}
+      </p>
+
+      <div class="tags">
+        {% for tag in project.tags %}
+          <span class="tag">{{ tag | escape }}</span>
+        {% endfor %}
+      </div>
+
+      <a class="github-link"
+         href="https://github.com/YuYinCheong/{{ project.github }}"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="View {{ project.title | escape }} on GitHub">
+
+        <i class="fab fa-github" aria-hidden="true"></i>
+        View on GitHub ↗
+
+      </a>
+
+    </div>
+
+    {% endfor %}
+
+  </details>
+
+  <div class="all-repositories">
+
+    <a href="https://github.com/YuYinCheong?tab=repositories"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      Explore all repositories on GitHub →
+
+    </a>
+
+  </div>
+
+</div>
+
+<script>
+(function () {
+  const root = document.querySelector('.yy-projects');
+  if (!root) return;
+
+  const buttons = root.querySelectorAll('.filter-button');
+  const cards = root.querySelectorAll('.project-card');
+
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+
+      const selected = button.dataset.filter;
+
+      buttons.forEach(function (item) {
+        item.classList.remove('active');
+        item.setAttribute('aria-pressed', 'false');
+      });
+
+      button.classList.add('active');
+      button.setAttribute('aria-pressed', 'true');
+
+      cards.forEach(function (card) {
+        card.hidden = selected !== 'All' &&
+                      card.dataset.category !== selected;
+      });
+
+    });
+  });
+})();
+</script>
