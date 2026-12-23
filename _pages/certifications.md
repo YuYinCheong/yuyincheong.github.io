@@ -1,62 +1,108 @@
 ---
 layout: single
-title: "Badges & Certifications"
+title: "Certifications & Digital Badges"
 permalink: /certifications/
 author_profile: true
 ---
 
 <style>
-  .credential-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-    margin: 20px 0 36px;
-  }
+
+.credential-grid {
+  display: block;
+  margin: 12px 0 35px;
+}
+
+.credential-card {
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  grid-template-rows: auto auto auto auto;
+  column-gap: 26px;
+  align-items: start;
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(128,128,128,0.25);
+}
+
+.credential-card:last-child {
+  border-bottom: none;
+}
+
+.credential-art {
+  grid-column: 1;
+  grid-row: 1 / 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  width: 115px;
+  height: 115px;
+}
+
+.credential-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.credential-card h3 {
+  grid-column: 2;
+  margin: 0 0 5px;
+  padding: 0;
+  border: none;
+  font-size: 1.05em;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.credential-card p {
+  grid-column: 2;
+  margin: 0 0 4px;
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+.credential-card .credential-date {
+  font-size: 0.8em;
+  font-style: italic;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.credential-card .credential-link {
+  grid-column: 2;
+  width: fit-content;
+  font-size: 0.8em;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.credential-card .credential-link:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 640px) {
+
   .credential-card {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    padding: 22px;
-    border: 1px solid rgba(128, 128, 128, 0.35);
-    border-radius: 12px;
+    grid-template-columns: 78px minmax(0, 1fr);
+    column-gap: 16px;
+    padding: 18px 0;
   }
+
   .credential-art {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 180px;
-    margin-bottom: 20px;
-    padding: 12px;
-    background: #fff;
-    border-radius: 8px;
+    width: 78px;
+    height: 78px;
   }
-  .credential-art img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
+
   .credential-card h3 {
-    margin: 0 0 10px;
-    font-size: 1.05em;
-    line-height: 1.4;
+    font-size: 1em;
   }
+
   .credential-card p {
-    margin: 0 0 8px;
-    font-size: 0.85em;
-    line-height: 1.5;
+    font-size: 0.82em;
   }
-  .credential-card .credential-date {
-    margin-bottom: 20px;
-  }
-  .credential-card .credential-link {
-    margin-top: auto;
-    font-size: 0.85em;
-    font-weight: 600;
-  }
-  @media (max-width: 640px) {
-    .credential-grid { grid-template-columns: 1fr; }
-  }
+
+}
+
 </style>
 
 <h2>Artificial Intelligence &amp; Data Tools</h2>
