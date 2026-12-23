@@ -13,13 +13,9 @@ My academic and professional interests include data science, data engineering, a
 
 ## Research
 
-**Multi-Omics Data Integration for Prediabetes Research**
+**[Multi-Omics Data Integration for Prediabetes Research](/research/)**
 
-As a research assistant in the Chalk-Carey Research Group at UNF, I worked with biomedical datasets from the Integrative Human Microbiome Project (iHMP), focusing on microbiome and metabolomics data.
-
-Using Python, Django, pandas, and MySQL, I developed data processing workflows and relational database structures to organize and standardize approximately 62,000 records across 961 files. This work supported downstream analysis and therapeutic target discovery in prediabetes.
-
-I presented this research at the UNF Undergraduate Research Symposium.
+As a research assistant in the Chalk-Carey Research Group at UNF, I developed data processing workflows and relational database structures to integrate microbiome and metabolomics data from the Integrative Human Microbiome Project (iHMP).
 
 ## Selected Projects
 
